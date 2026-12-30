@@ -1,0 +1,9 @@
+httpx
+pydantic>=2
+python-dotenv
+pandas
+matplotlib
+langgraph>=1.0
+langchain>=1.0
+langchain-openai>=1.0
+jupyter
