@@ -1,6 +1,6 @@
 # Домашка 3: фреймворк, критик, каскад
 
-Агент с двумя инструментами (`web_search`, `page_find` по английской Википедии) на 40 вопросах из `data/fresh_2026.jsonl` (выборка с seed 0). Фреймворк: LangGraph. Модели: `openai/gpt-4o-mini` и `anthropic/claude-sonnet-4.6` через AITUNNEL.
+Агент с двумя инструментами (`web_search`, `page_find` по английской Википедии) на 40 вопросах из `data/fresh_2026.jsonl` (выборка с seed 0). Фреймворк: LangGraph. Модели: `openai/gpt-4o-mini` и `anthropic/claude-sonnet-4.6`.
 
 ## Итог
 
